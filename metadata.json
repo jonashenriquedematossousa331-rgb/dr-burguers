@@ -1,0 +1,6 @@
+{
+  "name": "DR-BURGUERS",
+  "description": "Hamburgueria artesanal premium DR-BURGUERS — cardápio interativo, combos exclusivos e pedido rápido pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
